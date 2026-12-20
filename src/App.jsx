@@ -4,7 +4,7 @@ import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 import { Toaster } from "react-hot-toast";
 
 import GlobalStyles from "./styles/GlobalStyles";
-import Dashboard from "./pages/dashboard";
+import Dashboard from "./pages/Dashboard";
 import Bookings from "./pages/bookings";
 import Cabins from "./pages/Cabins";
 import Users from "./pages/Users";
