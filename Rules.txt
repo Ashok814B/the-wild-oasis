@@ -1,0 +1,1 @@
+We have kept all outlets inside a main element as all the components returns fragments instead of div which will create mess
